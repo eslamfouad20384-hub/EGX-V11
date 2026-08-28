@@ -41,10 +41,10 @@ EGX100 = [
     "IRON.CA", "ATQA.CA", "EGCH.CA", "ALCN.CA",
     "MPCO.CA", "ELSH.CA", "MEPA.CA", "ODIN.CA", "EGAS.CA",
     "RACC.CA", "PRCL.CA", "BINV.CA", "EDBM.CA", "MCQE.CA", "PRMH.CA",
-    "MOIL.CA", "NIPH.CA", "ISPH.CA", "IDHC.CA", 
+    "MOIL.CA", "NIPH.CA", "ISPH.CA", 
     "UNIT.CA", "PHAR.CA", "TRTO.CA", "OIH.CA",
     "ICFC.CA", "ELKA.CA", 
-    "ATLC.CA", "COSG.CA", "MEDA.CA", "AMPI.CA", "COPR.CA", "SAIB.CA",
+    "ATLC.CA", "COSG.CA", "AMPI.CA", "COPR.CA", "SAIB.CA",
     # Added strong / strategic coverage candidates
     "CLHO.CA", "EFIH.CA", "MTIE.CA", "BTFH.CA",
 ]
